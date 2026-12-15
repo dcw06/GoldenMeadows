@@ -1,0 +1,29 @@
+COMPANY: VERTEX ENERGY SOLUTIONS INC. (Ticker: VRTX)
+FILING: ANNUAL REPORT ON FORM 10-K
+FISCAL YEAR ENDED: DECEMBER 31, 2023
+
+ITEM 1. BUSINESS
+Vertex Energy Solutions is a leading provider of modular, scalable energy storage systems for commercial and industrial applications. Our proprietary "VoltStack" technology utilizes a novel lithium-iron-phosphate chemistry, emphasizing safety and lifecycle longevity. The company operates in two segments: System Sales (70% of FY23 revenue) and Long-Term Service Contracts (30%).
+
+ITEM 1A. RISK FACTORS
+**Supply Chain Concentration:** Approximately 60% of our anode materials are sourced from a single supplier, Graphite Co., based in Region X. Any geopolitical disruption or contractual failure with this supplier could severely impact production and margins.
+**Regulatory Reliance:** A significant portion of our project pipeline depends on government incentives under the "Clean Infrastructure Act." The renewal or reduction of these incentives in 2024 poses a material risk to future profitability.
+**Technology Obsolescence:** The energy storage market is evolving rapidly. Competitors are investing heavily in solid-state battery research. Our current technology may become less competitive if we fail to innovate.
+
+ITEM 7. MANAGEMENT'S DISCUSSION & ANALYSIS (MD&A)
+**Results of Operations:**
+FY23 Revenue: $845M (↑18% from FY22)
+FY23 Gross Margin: 22% (↓4 pp from FY26)
+The 4-percentage-point decline in gross margin was primarily attributable to:
+1. Persistent inflation in key raw material costs (notably lithium carbonate and cobalt), which increased our COGS by approximately 15%.
+2. One-time costs associated with re-tooling our Nevada production line to meet new safety standards.
+To mitigate these pressures, management has initiated a dual-sourcing strategy for lithium and is investing in automation to reduce labor costs by an estimated 5% over the next 18 months.
+**Liquidity & Capital Resources:** We ended FY23 with $320M in cash and equivalents. Capital expenditures are projected to increase to $180M in FY24, focused on expanding our manufacturing capacity in Texas.
+
+(Table: Selected Financial Data)
+| Metric               | FY2023     | FY2022     | Change     |
+|----------------------|------------|------------|------------|
+| Total Revenue        | $845.2M    | $716.5M    | +18.0%     |
+| Cost of Goods Sold   | $659.3M    | $515.9M    | +27.8%     |
+| **Operating Income** | **$64.1M** | **$98.7M** | **-35.1%** |
+| Operating Margin     | 7.6%       | 13.8%      | -6.2 pp    |

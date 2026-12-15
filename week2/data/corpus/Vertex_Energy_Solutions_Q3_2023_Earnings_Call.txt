@@ -1,0 +1,17 @@
+VERTEX ENERGY SOLUTIONS - Q3 2023 EARNINGS CALL TRANSCRIPT
+DATE: November 2, 2023
+PARTICIPANTS: Alex Chen (CEO), Maria Rodriguez (CFO), Sarah Lin (COO)
+
+**Alex Chen (CEO):**
+"Good morning. Q3 revenue of $225M was in line with guidance. However, gross margin of 20% was below our expectations. The shortfall was almost entirely due to an unanticipated price surge in electrolyte solutions following a plant fire at a major supplier. We've secured alternative supply, but at a 10-15% premium for the next two quarters."
+
+**Maria Rodriguez (CFO):**
+"Thank you, Alex. To add color on the guidance: we are revising our full-year operating margin forecast down to 7-8% from 9-10%, primarily reflecting these persistent input cost pressures. On a positive note, our service contract backlog grew to $1.2B, providing high-visibility recurring revenue."
+
+**Q&A - Analyst James Carter (Wellspeak Partners):**
+"Carter: You mentioned input cost pressures. How much of the margin headwind is permanent versus transitory?"
+"Chen: We view about half of it as transitory, related to the supply shock. The other half is structural, as the market for battery-grade materials remains tight. Our R&D focus on reducing cobalt dependency is a direct response to this."
+
+**Q&A - Analyst Priya Mehta (Global Insight):**
+"Mehta: Can you quantify the impact of the Clean Infrastructure Act incentives on your project pipeline?"
+"Rodriguez: Approximately 30% of our qualified pipeline for 2024 is directly contingent on those incentives. We are actively engaging with policymakers on their renewal."

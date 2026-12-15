@@ -1,0 +1,33 @@
+{
+  "item_id": "998b4dcb0e0cad49ad05ea6237bb1d7ac49c9e5b352ce55fc2d9f1f3632f4f4e",
+  "external_id": "summit-calendar",
+  "headline": "Summit announces earnings call date",
+  "published_date": "2023-10-20",
+  "source": "simulated_market_news.html",
+  "page": null,
+  "text": "$SMTB Summit Bank Corp will hold its quarterly earnings conference call on October 26 at 10 a.m. The presentation will be available on its website.",
+  "entities": [
+    {
+      "ticker": "SMTB",
+      "company": "Summit Bank Corp",
+      "namespace": "fictional_week2"
+    }
+  ],
+  "tables_json": [],
+  "content_hash": "b373893423f9666b1685c1d8158d244b8f21ed7d34784a50c1a65438150254c8",
+  "sentiment_label": "Neutral",
+  "sentiment_score": -0.015567312017083168,
+  "confidence": 0.9492138624191284,
+  "probabilities": {
+    "positive": 0.017609430477023125,
+    "negative": 0.03317674249410629,
+    "neutral": 0.9492138624191284
+  },
+  "token_count": 38,
+  "window_count": 1,
+  "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+  "simulated": 1,
+  "fixture_origin": "supplemental_synthetic",
+  "first_seen": "2026-09-28T22:30:25.838171+00:00",
+  "last_seen": "2026-09-28T22:30:28.210110+00:00"
+}

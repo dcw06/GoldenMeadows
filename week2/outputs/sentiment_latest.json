@@ -1,0 +1,256 @@
+[
+  {
+    "item_id": "998b4dcb0e0cad49ad05ea6237bb1d7ac49c9e5b352ce55fc2d9f1f3632f4f4e",
+    "external_id": "summit-calendar",
+    "headline": "Summit announces earnings call date",
+    "published_date": "2023-10-20",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$SMTB Summit Bank Corp will hold its quarterly earnings conference call on October 26 at 10 a.m. The presentation will be available on its website.",
+    "entities": [
+      {
+        "ticker": "SMTB",
+        "company": "Summit Bank Corp",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "b373893423f9666b1685c1d8158d244b8f21ed7d34784a50c1a65438150254c8",
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.015567312017083168,
+    "confidence": 0.9492138624191284,
+    "probabilities": {
+      "positive": 0.017609430477023125,
+      "negative": 0.03317674249410629,
+      "neutral": 0.9492138624191284
+    },
+    "token_count": 38,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "18f0118131cd66d58a902a742679ceef85f5fa1878bcaa52c7cdad19dcec99f4",
+    "external_id": "summit-growth",
+    "headline": "Summit reports improved fee income",
+    "published_date": "2023-10-27",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$SMTB Summit Bank Corp reported a 15% increase in fee income, exceeding expectations and supporting higher profits.",
+    "entities": [
+      {
+        "ticker": "SMTB",
+        "company": "Summit Bank Corp",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "d209554d2f4c0806813c75f949aee926b464b7d48cf1dd776d8a86558c6dcb84",
+    "sentiment_label": "Positive",
+    "sentiment_score": 0.9388661272823811,
+    "confidence": 0.9599506855010986,
+    "probabilities": {
+      "positive": 0.9599506855010986,
+      "negative": 0.021084558218717575,
+      "neutral": 0.01896468922495842
+    },
+    "token_count": 29,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "77188f589e1c9356a6865407a58b47f4458bc4a564d843f3910d7d9d3634b7d5",
+    "external_id": "vertex-win",
+    "headline": "Vertex wins major storage contract",
+    "published_date": "2023-11-03",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$VRTX Vertex Energy Solutions reported strong order growth and a profitable new storage contract. Management expects higher earnings.",
+    "entities": [
+      {
+        "ticker": "VRTX",
+        "company": "Vertex Energy Solutions",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "89c88034c72fe41f8d73570656608682a0f0974017b91139dc3db5bf4d506933",
+    "sentiment_label": "Positive",
+    "sentiment_score": 0.940528167411685,
+    "confidence": 0.9601799249649048,
+    "probabilities": {
+      "positive": 0.9601799249649048,
+      "negative": 0.019651757553219795,
+      "neutral": 0.020168323069810867
+    },
+    "token_count": 29,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "1e6400265ebb18428aa54fc5ffabcb48758fef42f1ec26e9023fd2c7ebcf1761",
+    "external_id": "vertex-cost",
+    "headline": "Vertex faces higher material costs",
+    "published_date": "2023-11-04",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$VRTX Vertex Energy Solutions lowered its margin forecast following a supplier disruption and higher input costs. Profitability is under pressure.",
+    "entities": [
+      {
+        "ticker": "VRTX",
+        "company": "Vertex Energy Solutions",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "281f9b0a472291f1940d6b2ddff5ddfec0425281d44cb56c54ac7d24ff78b9f5",
+    "sentiment_label": "Negative",
+    "sentiment_score": -0.9633128186687827,
+    "confidence": 0.9714182019233704,
+    "probabilities": {
+      "positive": 0.00810538325458765,
+      "negative": 0.9714182019233704,
+      "neutral": 0.0204764474183321
+    },
+    "token_count": 32,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "5668cb6af04fcd33884742127198364d4e2dcbae5fc05c203977ed15dd8e09ea",
+    "external_id": "aether-warning",
+    "headline": "Aether warns of falling profit",
+    "published_date": "2023-11-10",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$AETH Aether Retail Group warned that weak demand and inventory markdowns will reduce operating profit. Earnings fell sharply.",
+    "entities": [
+      {
+        "ticker": "AETH",
+        "company": "Aether Retail Group",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "6ebeb76a1030020b8d77dae8fea1a93dd4476a3de685f5b13dba6bccd764575e",
+    "sentiment_label": "Negative",
+    "sentiment_score": -0.9678283408284187,
+    "confidence": 0.9755868315696716,
+    "probabilities": {
+      "positive": 0.007758490741252899,
+      "negative": 0.9755868315696716,
+      "neutral": 0.016654564067721367
+    },
+    "token_count": 32,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "fb3b7b2cc74ac0a14ad7dbc19b22cd126e0892df5e5163bae89d104db9f6ed59",
+    "external_id": "aether-plan",
+    "headline": "Aether outlines inventory initiative",
+    "published_date": "2023-11-11",
+    "source": "simulated_market_news.html",
+    "page": null,
+    "text": "$AETH Aether Retail Group plans to pilot a new inventory planning system. Management did not provide earnings guidance for the pilot.",
+    "entities": [
+      {
+        "ticker": "AETH",
+        "company": "Aether Retail Group",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [],
+    "content_hash": "46da4677cff6ef8817cf02d462b54d4fbd7214ecc2eec75b83027fe7cf733110",
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.004652002826333046,
+    "confidence": 0.93551105260849,
+    "probabilities": {
+      "positive": 0.029918434098362923,
+      "negative": 0.03457043692469597,
+      "neutral": 0.93551105260849
+    },
+    "token_count": 32,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  },
+  {
+    "item_id": "bf4df412c3c54b29b29193deef9525aee684d9aad35d1d14b5ee4bbc93abe4f3",
+    "external_id": "broker_research.pdf:1",
+    "headline": "Vertex profitability under pressure despite revenue growth",
+    "published_date": "2024-02-15",
+    "source": "broker_research.pdf",
+    "page": 1,
+    "text": "Tickers: $VRTX Vertex Energy Solutions faces deteriorating profitability due to rising raw material costs. Operating income fell despite higher revenue. We see significant downside risk to near-term earnings. These are supplemental fictional research opinions.",
+    "entities": [
+      {
+        "ticker": "VRTX",
+        "company": "Vertex Energy Solutions",
+        "namespace": "fictional_week2"
+      }
+    ],
+    "tables_json": [
+      [
+        [
+          "Metric",
+          "FY2023",
+          "FY2022"
+        ],
+        [
+          "Revenue",
+          "845.2",
+          "716.5"
+        ],
+        [
+          "Operating income",
+          "64.1",
+          "98.7"
+        ],
+        [
+          "Operating margin",
+          "7.6%",
+          "13.8%"
+        ]
+      ]
+    ],
+    "content_hash": "719d3de3df72d5d63d7181ff02e49b01f4b2466b59922e8f5f647ba6f1a0de37",
+    "sentiment_label": "Negative",
+    "sentiment_score": -0.9395471438765526,
+    "confidence": 0.9497162103652954,
+    "probabilities": {
+      "positive": 0.010169066488742828,
+      "negative": 0.9497162103652954,
+      "neutral": 0.04011473059654236
+    },
+    "token_count": 56,
+    "window_count": 1,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+    "simulated": 1,
+    "fixture_origin": "supplemental_synthetic",
+    "first_seen": "2026-09-28T22:30:25.838171+00:00",
+    "last_seen": "2026-09-28T22:30:28.210110+00:00"
+  }
+]

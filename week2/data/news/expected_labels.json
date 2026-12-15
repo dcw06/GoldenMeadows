@@ -1,0 +1,12 @@
+{
+  "purpose": "Small author-labeled synthetic smoke set; not an independent sentiment benchmark",
+  "labels": {
+    "vertex-win": "Positive",
+    "aether-warning": "Negative",
+    "summit-calendar": "Neutral",
+    "vertex-cost": "Negative",
+    "aether-plan": "Neutral",
+    "summit-growth": "Positive",
+    "broker_research.pdf:1": "Negative"
+  }
+}

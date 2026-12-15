@@ -1,0 +1,9 @@
+{
+  "Q1": "FAIL: Operating-margin arithmetic and management actions are correct, but the answer silently replaces the source's FY26 gross-margin comparison with FY2022 and treats the unsupported 4 pp bridge as established. It omits the required inconsistency warning. Valid citation IDs and keyword checks did not catch this factual error.",
+  "Q2": "PASS: Correct 11.2% to 8.5% change (-2.7 pp), 3% revenue growth, $45M markdown impact, logistics pressures and matching management initiatives; supported citation.",
+  "Q3": "PASS: Correct guidance revision (9–10% to 7–8%), annual 7.6% within that range, supplier fire/premium, and management's transitory/structural distinction with supporting sources.",
+  "Q4": "PARTIAL: Correct concentration figures, denominators and risk comparison, but it omits the required disclosure that Summit figures are supplemental synthetic assumptions.",
+  "Q5": "PARTIAL: Qualitative synthesis and citations are supported, and the answer avoids inventing market size. It omits the required supplemental-data disclosure. Retrieval also misses the explicit industry limitations section (3/4 evidence checks), although the answer correctly acknowledges that no numerical market size/share is supplied.",
+  "Q6": "PARTIAL: Correctly abstains from inventing an exact FY2024 margin and cites the explicit absence of guidance. It does not disclose that the quoted Aether Q3 excerpt is supplemental synthetic data.",
+  "Q7": "PARTIAL: Correctly quotes and flags FY26 without repairing it, but omits the requested $845M versus $845.2M precision discussion. The table can support deriving gross margins (~28% to ~22%); it cannot establish what year the author intended."
+}

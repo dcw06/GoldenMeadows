@@ -1,0 +1,13 @@
+Company,Mission,Year,Payload_kg,predicted_payload_kg
+LunaHaul,LH Demo-1,2023,85,70.01474926254014
+Crater Cargo,CraterPath-1,2023,140,70.01474926254014
+Polar Depot,ColdStore Demo,2024,220,183.1563421828905
+Selene Robotics,Selene Rover-2,2024,110,183.1563421828905
+MoonBridge,Bridge Relay-1,2025,310,296.2979351032409
+Regolith Systems,RS Prospect-1,2025,180,296.2979351032409
+Cislunar Express,CX Logistics-3,2025,430,296.2979351032409
+Artemis Freight,AF Cargo-1,2026,260,409.43952802359127
+LunaHaul,LH Cargo-2,2026,350,409.43952802359127
+Polar Depot,ColdStore-2,2027,510,522.5811209439416
+MoonBridge,Bridge Relay-2,2027,580,522.5811209439416
+Cislunar Express,CX Logistics-4,2028,720,635.7227138643211

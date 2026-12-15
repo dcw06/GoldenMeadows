@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.Rhistory
+*.log
+!audit/pytest.log
+
+# Local submission copies and redundant downloads
+/submission/
+/10K_Reports.zip
+/Earnings_Transcripts.zip
+/constituents.csv
+/scatter-data.csv
+
+project_apollo/.matplotlib-cache/
+week2/models/cache/
+week2/models/finbert/
+week2/models/embeddings/
+week2/.matplotlib-cache/
+week2/outputs/*.lock
+week2/outputs/*.db-wal
+week2/outputs/*.db-shm

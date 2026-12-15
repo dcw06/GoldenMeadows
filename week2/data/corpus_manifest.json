@@ -1,0 +1,65 @@
+[
+  {
+    "path": "corpus/Vertex_Energy_Solutions_FY2023_10K.txt",
+    "company": "Vertex",
+    "source_type": "annual_report",
+    "origin": "supplied_excerpt",
+    "period": "FY2023",
+    "simulated": true,
+    "sha256": "128394c99c6e87adb0e5ec644aed52617b72b02fc500c20d1204ddc4b522ec6d"
+  },
+  {
+    "path": "corpus/Aether_Retail_Group_FY2023_10K.txt",
+    "company": "Aether",
+    "source_type": "annual_report",
+    "origin": "supplied_excerpt",
+    "period": "FY2023",
+    "simulated": true,
+    "sha256": "aad5eb1965852101c794a4e37d0e2117d3370cc4364f27accbcad12691fdd700"
+  },
+  {
+    "path": "corpus/Vertex_Energy_Solutions_Q3_2023_Earnings_Call.txt",
+    "company": "Vertex",
+    "source_type": "earnings_call",
+    "origin": "supplied_excerpt",
+    "period": "Q3 2023",
+    "simulated": true,
+    "sha256": "4f87850472947621029ce287c347be5fe242e859a251928433fc2798ee4d0996"
+  },
+  {
+    "path": "corpus/Summit_Bank_Corp_FY2023_10K.pdf",
+    "company": "Summit",
+    "source_type": "annual_report",
+    "origin": "supplemental_synthetic",
+    "period": "FY2023",
+    "simulated": true,
+    "sha256": "8600e6e60ae326fe831ebdc3b55485b7bfcc13810523deb0717e1b31d9f56acb"
+  },
+  {
+    "path": "corpus/Aether_Q3_2023_Earnings_Call.txt",
+    "company": "Aether",
+    "source_type": "earnings_call",
+    "origin": "supplemental_synthetic",
+    "period": "Q3 2023",
+    "simulated": true,
+    "sha256": "f820080680b70ceb84a096519a9dc5ae27311710a9f940252b593429fea31461"
+  },
+  {
+    "path": "corpus/Summit_Q3_2023_Earnings_Call.txt",
+    "company": "Summit",
+    "source_type": "earnings_call",
+    "origin": "supplemental_synthetic",
+    "period": "Q3 2023",
+    "simulated": true,
+    "sha256": "a307c1006da898eccaff8668ec1ecd3e57e66cf0ff2da665bb44ea851332999c"
+  },
+  {
+    "path": "corpus/Renewable_Energy_Storage_2023.pdf",
+    "company": "Industry",
+    "source_type": "industry_report",
+    "origin": "supplemental_synthetic",
+    "period": "2023",
+    "simulated": true,
+    "sha256": "90e87c1bfd324d0a76b6a7600824405e1388c6187132eeffc526c5cffadd3824"
+  }
+]

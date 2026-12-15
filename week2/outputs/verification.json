@@ -1,0 +1,54 @@
+{
+  "verified_at": "2026-09-28T22:35:38.110087+00:00",
+  "schedule": {
+    "interval_seconds": 2,
+    "cycles": [
+      {
+        "run_id": "a599cb2d-8eac-404f-ac5f-f83558b07452",
+        "started_at": "2026-09-28T22:30:25.838171+00:00",
+        "finished_at": "2026-09-28T22:30:26.193587+00:00",
+        "status": "success",
+        "extracted": 7,
+        "scored": 7,
+        "unchanged": 0,
+        "rejected": 0,
+        "error": null
+      },
+      {
+        "run_id": "f0da20b6-2a5f-4420-a3c4-a7a11e2068d0",
+        "started_at": "2026-09-28T22:30:28.210110+00:00",
+        "finished_at": "2026-09-28T22:30:28.252461+00:00",
+        "status": "success",
+        "extracted": 7,
+        "scored": 0,
+        "unchanged": 7,
+        "rejected": 0,
+        "error": null
+      }
+    ],
+    "stored_records": 7
+  },
+  "test_results": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "16 Week 2 tests and 6 existing Apollo tests"
+  },
+  "live_rag_queries": 7,
+  "end_to_end_answer": "end_to_end_answer.json",
+  "artifact_check": {
+    "verified_at": "2026-09-28T22:38:11.798361+00:00",
+    "workbook_queries": 7,
+    "database_integrity": "ok",
+    "model_files_hash_verified": 11,
+    "report_links": "valid"
+  },
+  "latest_comprehensive_audit": {
+    "report": "../../WEEKS_1_2_AUDIT.md",
+    "results": "../../audit/results.json",
+    "tests_passed": 27,
+    "audit_groups_passed": 12,
+    "note": "Original test_results retains the initial verification; submission preparation adds CLI, review-binding and model-restoration regression tests."
+  }
+}

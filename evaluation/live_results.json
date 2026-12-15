@@ -1,0 +1,72 @@
+{
+  "timestamp_utc": "2026-09-28T22:01:33.271587+00:00",
+  "model": "gpt-4.1-mini",
+  "dataset_sha256": "670a3b35d463c323afe7641fbdf14d3b685dbf41fb7c805c283b9dd9bc4c018f",
+  "results": [
+    {
+      "question": "Which company has the largest market cap? Give the exact USD amount and CSV row.",
+      "answer": "The company with the largest market cap is Nvidia with a market cap of 5,009,871,732,736 USD. This information is from the file constituents-financials.csv, row 352.",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "used_evidence_tool": true,
+        "required_text": true
+      },
+      "tool_calls": [
+        "analyze_financial_data"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Which company has the highest reported dividend yield? Give the percentage and CSV row.",
+      "answer": "The company with the highest reported dividend yield is Conagra Brands (ticker: CAG) with a dividend yield of 8.52%. This data is from the file constituents-financials.csv, row 121.",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "used_evidence_tool": true,
+        "required_text": true
+      },
+      "tool_calls": [
+        "analyze_financial_data"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What are AAPL's price, P/E ratio, and market cap? Give exact values and CSV row.",
+      "answer": "Apple Inc. (AAPL) has the following values from the dataset (constituents-financials.csv, row 41):\n- Price: $333.02\n- P/E Ratio (Price/Earnings): 38.9042\n- Market Cap: $4,891,182,891,008 (approximately 4.89 trillion USD)",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "used_evidence_tool": true,
+        "required_text": true
+      },
+      "tool_calls": [
+        "analyze_financial_data",
+        "analyze_financial_data",
+        "analyze_financial_data"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Use search_company_facts to retrieve AAPL's company description. Which sector is it in? Cite the CSV row.",
+      "answer": "Apple Inc. (AAPL) is an S&P 500 company in the Technology Hardware, Storage & Peripherals sector. This information is from the file constituents-financials.csv, row 41.",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "required_text": true,
+        "used_evidence_tool": true,
+        "required_tool": true
+      },
+      "tool_calls": [
+        "search_company_facts"
+      ],
+      "passed": true
+    }
+  ],
+  "status": "completed",
+  "grading_note": "Company names or tickers accepted; sector checked against literal CSV label. Numeric tolerance permits rounding to two decimal places. Saved answers regraded locally; no extra model call."
+}

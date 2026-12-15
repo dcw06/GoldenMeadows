@@ -1,0 +1,17 @@
+{
+  "supplied": [
+    "10K_Reports/Vertex_Energy_Solutions_FY2023_10K.txt",
+    "10K_Reports/Aether_Retail_Group_FY2023_10K.txt",
+    "Earnings_Transcripts/Vertex_Energy_Solutions_Q3_2023_Earnings_Call.txt"
+  ],
+  "missing": [
+    "Summit employer report",
+    "Aether and Summit employer transcripts",
+    "Industry report",
+    "Advanced_RAG_Implementation_Guide.md",
+    "Evaluation_Template.xlsx",
+    "Simulated_News_Data_Package.zip",
+    "Sentiment_Analysis_Starter_Code.py"
+  ],
+  "policy": "Supplied excerpts are unchanged; missing data supplemented with explicitly labeled fictional fixtures."
+}

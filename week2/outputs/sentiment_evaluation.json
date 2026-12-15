@@ -1,0 +1,127 @@
+{
+  "evaluated_at": "2026-09-28T22:30:32.007962+00:00",
+  "correct": 7,
+  "total": 7,
+  "scope": "Small author-labeled synthetic smoke set; not an independent sentiment benchmark",
+  "records": [
+    {
+      "external_id": "aether-plan",
+      "headline": "Aether outlines inventory initiative",
+      "sentiment_label": "Neutral",
+      "sentiment_score": -0.004652002826333046,
+      "confidence": 0.93551105260849,
+      "probabilities": {
+        "positive": 0.029918434098362923,
+        "negative": 0.03457043692469597,
+        "neutral": 0.93551105260849
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Neutral",
+      "correct": true
+    },
+    {
+      "external_id": "aether-warning",
+      "headline": "Aether warns of falling profit",
+      "sentiment_label": "Negative",
+      "sentiment_score": -0.9678283408284187,
+      "confidence": 0.9755868315696716,
+      "probabilities": {
+        "positive": 0.007758490741252899,
+        "negative": 0.9755868315696716,
+        "neutral": 0.016654564067721367
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Negative",
+      "correct": true
+    },
+    {
+      "external_id": "broker_research.pdf:1",
+      "headline": "Vertex profitability under pressure despite revenue growth",
+      "sentiment_label": "Negative",
+      "sentiment_score": -0.9395471438765526,
+      "confidence": 0.9497162103652954,
+      "probabilities": {
+        "positive": 0.010169066488742828,
+        "negative": 0.9497162103652954,
+        "neutral": 0.04011473059654236
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Negative",
+      "correct": true
+    },
+    {
+      "external_id": "summit-calendar",
+      "headline": "Summit announces earnings call date",
+      "sentiment_label": "Neutral",
+      "sentiment_score": -0.015567312017083168,
+      "confidence": 0.9492138624191284,
+      "probabilities": {
+        "positive": 0.017609430477023125,
+        "negative": 0.03317674249410629,
+        "neutral": 0.9492138624191284
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Neutral",
+      "correct": true
+    },
+    {
+      "external_id": "summit-growth",
+      "headline": "Summit reports improved fee income",
+      "sentiment_label": "Positive",
+      "sentiment_score": 0.9388661272823811,
+      "confidence": 0.9599506855010986,
+      "probabilities": {
+        "positive": 0.9599506855010986,
+        "negative": 0.021084558218717575,
+        "neutral": 0.01896468922495842
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Positive",
+      "correct": true
+    },
+    {
+      "external_id": "vertex-cost",
+      "headline": "Vertex faces higher material costs",
+      "sentiment_label": "Negative",
+      "sentiment_score": -0.9633128186687827,
+      "confidence": 0.9714182019233704,
+      "probabilities": {
+        "positive": 0.00810538325458765,
+        "negative": 0.9714182019233704,
+        "neutral": 0.0204764474183321
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Negative",
+      "correct": true
+    },
+    {
+      "external_id": "vertex-win",
+      "headline": "Vertex wins major storage contract",
+      "sentiment_label": "Positive",
+      "sentiment_score": 0.940528167411685,
+      "confidence": 0.9601799249649048,
+      "probabilities": {
+        "positive": 0.9601799249649048,
+        "negative": 0.019651757553219795,
+        "neutral": 0.020168323069810867
+      },
+      "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43",
+      "expected": "Positive",
+      "correct": true
+    }
+  ],
+  "long_text_check": {
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.23820528186339615,
+    "confidence": 0.7092861018038744,
+    "probabilities": {
+      "positive": 0.02625430878005083,
+      "negative": 0.264459590643447,
+      "neutral": 0.7092861018038744
+    },
+    "token_count": 1208,
+    "window_count": 3,
+    "model_version": "ProsusAI/finbert@4556d13015211d73dccd3fdd39d39232506f3e43"
+  },
+  "long_text_note": "Verifies complete token coverage and probability normalization, not label accuracy."
+}

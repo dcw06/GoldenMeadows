@@ -1,0 +1,16 @@
+{
+  "reviewer": "Coding assistant source-by-source review; not independent human adjudication",
+  "criteria": [
+    "factual consistency",
+    "supporting citations",
+    "completeness",
+    "supplemental-data provenance",
+    "appropriate abstention"
+  ],
+  "pass": 2,
+  "partial": 4,
+  "fail": 1,
+  "evaluated_questions": 7,
+  "note": "Initial outputs are preserved. No failed model answer was rewritten to look correct.",
+  "evaluation_sha256": "b42b7cfc2a57c72b0d2782f18a2ceb6453ec589e9d6a5387cf461dfaf4f64474"
+}

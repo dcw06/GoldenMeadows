@@ -1,0 +1,5 @@
+company,mission,payload_kg,planned_launch,source_file,page,extraction_method
+LunaHaul,LH Cargo-2,350,2026-08-08,lunar_industry_report_sample.pdf,1,pypdf_text_table
+Polar Depot,ColdStore-2,510,2027-01-24,lunar_industry_report_sample.pdf,1,pypdf_text_table
+MoonBridge,Bridge Relay-2,580,2027-06-14,lunar_industry_report_sample.pdf,1,pypdf_text_table
+Cislunar Express,CX Logistics-4,720,2028-04-03,lunar_industry_report_sample.pdf,1,pypdf_text_table

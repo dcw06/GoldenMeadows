@@ -1,0 +1,9 @@
+company,announcement_date,funding_amount_usd,funding_round,headline,announcement_text,source_file,sentiment_score
+LunaHaul,2023-02-14,18000000.0,Seed,LunaHaul raises $18 million seed round,The successful financing accelerates development after promising engine tests and strong customer demand.,newspace_news_sample.html,1.0
+Crater Cargo,2023-06-08,42000000.0,Series A,Crater Cargo secures $42M Series A,The company reported strong progress but acknowledged a costly redesign and possible schedule delays.,newspace_news_sample.html,-0.3333333333333333
+Polar Depot,2023-11-19,65000000.0,Series B,Polar Depot announces $65 million Series B,A major contract win and successful cryogenic demonstration support an accelerated launch plan.,newspace_news_sample.html,1.0
+Selene Robotics,2024-03-04,12000000.0,Seed,Selene Robotics closes $12M seed financing,Funding supports rover production while supplier uncertainty creates risk for the original timeline.,newspace_news_sample.html,-0.3333333333333333
+MoonBridge,2024-07-22,90000000.0,Series C,MoonBridge raises $90 million Series C,"Record demand, a successful test campaign, and a new partnership improve confidence in the mission.",newspace_news_sample.html,1.0
+Regolith Systems,2024-10-10,30000000.0,Series A,Regolith Systems obtains $30M Series A,"The round provides runway, although a failed component test may delay qualification work.",newspace_news_sample.html,-1.0
+Cislunar Express,2025-01-16,120000000.0,Series D,Cislunar Express secures $120 million Series D,"Investors cited reliable operations, strong growth, and an on-time demonstration mission.",newspace_news_sample.html,1.0
+Artemis Freight,2025-05-29,25000000.0,Series A,Artemis Freight closes $25M Series A,"New capital follows a setback, budget pressure, and an uncertain launch-provider schedule.",newspace_news_sample.html,-1.0

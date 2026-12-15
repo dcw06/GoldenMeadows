@@ -1,0 +1,220 @@
+{
+  "timestamp_utc": "2026-09-28T23:18:09.237809+00:00",
+  "dataset_sha256": "670a3b35d463c323afe7641fbdf14d3b685dbf41fb7c805c283b9dd9bc4c018f",
+  "rows": 503,
+  "offline_answers": [
+    {
+      "question": "Which company has the largest market cap? Give the exact USD amount and CSV row.",
+      "answer": "Nvidia (NVDA) has the largest reported market cap at $5,009,871,732,736 [Source: constituents-financials.csv, row 352].",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "required_text": true
+      },
+      "passed": true
+    },
+    {
+      "question": "Which company has the highest reported dividend yield? Give the percentage and CSV row.",
+      "answer": "Conagra Brands (CAG) has the highest reported dividend yield at 8.52% [Source: constituents-financials.csv, row 121].",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "required_text": true
+      },
+      "passed": true
+    },
+    {
+      "question": "What are AAPL's price, P/E ratio, and market cap? Give exact values and CSV row.",
+      "answer": "Apple Inc. (AAPL) has a price of $333.02, P/E ratio of 38.90, and market cap of $4,891,182,891,008 [Source: constituents-financials.csv, row 41].",
+      "checks": {
+        "company": true,
+        "numbers": true,
+        "citation": true,
+        "required_text": true
+      },
+      "passed": true
+    }
+  ],
+  "structured_tools": [
+    {
+      "operation": "largest",
+      "metric": "Market Cap",
+      "passed": true
+    },
+    {
+      "operation": "smallest",
+      "metric": "Market Cap",
+      "passed": true
+    },
+    {
+      "operation": "average",
+      "metric": "Market Cap",
+      "passed": true
+    },
+    {
+      "operation": "largest",
+      "metric": "Price/Earnings",
+      "passed": true
+    },
+    {
+      "operation": "smallest",
+      "metric": "Price/Earnings",
+      "passed": true
+    },
+    {
+      "operation": "average",
+      "metric": "Price/Earnings",
+      "passed": true
+    },
+    {
+      "operation": "largest",
+      "metric": "Dividend Yield",
+      "passed": true
+    },
+    {
+      "operation": "smallest",
+      "metric": "Dividend Yield",
+      "passed": true
+    },
+    {
+      "operation": "average",
+      "metric": "Dividend Yield",
+      "passed": true
+    },
+    {
+      "operation": "missing lookup",
+      "ticker": "NOT_A_TICKER",
+      "passed": true
+    },
+    {
+      "operation": "missing lookup",
+      "ticker": "ALB",
+      "passed": true
+    }
+  ],
+  "retrieval": [
+    {
+      "query": "NVDA",
+      "expected": "NVDA",
+      "hash_top5": [
+        "NI",
+        "EQR",
+        "NVDA",
+        "PAYX",
+        "WM"
+      ],
+      "hybrid_top5": [
+        "NVDA",
+        "NI",
+        "EQR",
+        "PAYX",
+        "WM"
+      ],
+      "hash_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "query": "CAG",
+      "expected": "CAG",
+      "hash_top5": [
+        "MCK",
+        "BBY",
+        "CAG",
+        "VRSN",
+        "SCHW"
+      ],
+      "hybrid_top5": [
+        "CAG",
+        "MCK",
+        "BBY",
+        "VRSN",
+        "SCHW"
+      ],
+      "hash_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "query": "AAPL",
+      "expected": "AAPL",
+      "hash_top5": [
+        "CTLT",
+        "ANSS",
+        "MMC",
+        "BRK.B",
+        "HOLX"
+      ],
+      "hybrid_top5": [
+        "AAPL",
+        "CTLT",
+        "ANSS",
+        "MMC",
+        "BRK.B"
+      ],
+      "hash_hit": false,
+      "hybrid_hit": true
+    },
+    {
+      "query": "Apple",
+      "expected": "AAPL",
+      "hash_top5": [
+        "GRMN",
+        "LRCX",
+        "NSC",
+        "COST",
+        "AAPL"
+      ],
+      "hybrid_top5": [
+        "GRMN",
+        "LRCX",
+        "NSC",
+        "COST",
+        "AAPL"
+      ],
+      "hash_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "query": "Nvidia",
+      "expected": "NVDA",
+      "hash_top5": [
+        "CTSH",
+        "CHRW",
+        "CHTR",
+        "KIM",
+        "FSLR"
+      ],
+      "hybrid_top5": [
+        "CTSH",
+        "CHRW",
+        "CHTR",
+        "KIM",
+        "FSLR"
+      ],
+      "hash_hit": false,
+      "hybrid_hit": false
+    },
+    {
+      "query": "Conagra Brands",
+      "expected": "CAG",
+      "hash_top5": [
+        "ODFL",
+        "CAG",
+        "BLK",
+        "MCD",
+        "DD"
+      ],
+      "hybrid_top5": [
+        "ODFL",
+        "CAG",
+        "BLK",
+        "MCD",
+        "DD"
+      ],
+      "hash_hit": true,
+      "hybrid_hit": true
+    }
+  ],
+  "scope": "Offline and tool tests do not measure generated chatbot accuracy."
+}

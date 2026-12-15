@@ -1,0 +1,10 @@
+{
+  "funding_records": 8,
+  "pdf_records": 4,
+  "sentiment_rho": -0.8796372624671771,
+  "sentiment_p": 0.0039752448439614434,
+  "linear_mae": 0.9324009324009346,
+  "naive_mae": 2.25,
+  "payload_r2": 0.8191415661512335,
+  "payload_slope": 113.14159292035399
+}
